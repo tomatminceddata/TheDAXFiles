@@ -24,9 +24,9 @@ The ring is made with the custom visual [Deneb](https://deneb.guide).
 
 Composite models are supported: if your model links to remote Power BI semantic models, the ring and the export show where each object comes from. The DAX of a remote measure is not part of the composite model's files, so what it depends on can't be shown.
 
-## What it doesn't do yet
+## What it doesn't (fully) do yet
 
-DAX user-defined functions (UDFs) are not supported at the moment.
+DAX user-defined functions (UDFs) are only partly supported at the moment, meaning: not properly tested yet.
 
 ## Where it is going
 
